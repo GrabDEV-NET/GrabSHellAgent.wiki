@@ -1,6 +1,8 @@
-# Create SSH keys
+<sub>🇬🇧 English · [🇩🇪 Deutsch](SSH-Schlüssel-erzeugen)</sub>
 
-![GrabKEYgen](images/keygen.webp)
+<img src="images/icon-keygen.webp" width="56" align="right" alt="">
+
+![GrabKEYgen](images/en/keygen.webp)
 
 ## What GrabKEYgen is
 
@@ -27,4 +29,4 @@ Without a passphrase, anyone who gets the file can use the key. That's why GrabK
 Copy the **Public key** with **Copy** and paste it into `~/.ssh/authorized_keys` on the server. The **Fingerprint** helps you compare.
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/keygen/index.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/keygen/index.html).</sub>

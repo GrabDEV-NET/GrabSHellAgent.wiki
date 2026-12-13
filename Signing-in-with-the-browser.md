@@ -1,10 +1,12 @@
+<sub>🇬🇧 English · [🇩🇪 Deutsch](Anmeldung-im-Browser)</sub>
+
 Some websites let you sign in with an SSH signature instead of a password. The browser extension connects these sites to GrabSHellAgent.
 
-![The agent asks which key to sign in with](images/agent-login.webp)
+![The agent asks which key to sign in with](images/en/agent-login.webp)
 
 ## Set up
 
-1. Install [GrabSHellAgent](GrabSHellAgent). If Firefox is installed, the installer offers the Firefox extension on its last page. It is signed by Mozilla.
+1. Install [GrabSHellAgent](GrabSHellAgent-at-a-glance). If Firefox is installed, the installer offers the Firefox extension on its last page. It is signed by Mozilla.
 2. Confirm the installation in Firefox.
 3. On the website you want, open the extension's popup and allow the site.
 
@@ -33,4 +35,4 @@ In the agent, **Web sites** shows all sites that may ask for a login with a key.
 - The private key never leaves the agent. That's why sites that want you to upload a key file aren't supported.
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/browser.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/agent/browser.html).</sub>

@@ -1,3 +1,5 @@
+<sub>🇬🇧 English · [🇩🇪 Deutsch](Agent-Forwarding-nutzen)</sub>
+
 ## What for
 
 If you're working on a server and want to go on from there, for example `git pull` from a private repository or `ssh` to the next server, the server needs a key. With agent forwarding, it asks the agent on your PC for a signature. The key itself stays on your PC.
@@ -33,4 +35,4 @@ A team file or database file can never turn off the prompt.
 > Anyone with administrator rights on the server can use your forwarded agent while the connection is open. So leave the prompt on, especially for servers you don't manage yourself.
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/forwarding.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/agent/forwarding.html).</sub>

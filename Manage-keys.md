@@ -1,3 +1,5 @@
+<sub>🇬🇧 English · [🇩🇪 Deutsch](Schlüssel-verwalten)</sub>
+
 ## Add a key
 
 1. Click **Add key** and choose the private key file (OpenSSH or PuTTY `.ppk`).
@@ -5,7 +7,7 @@
 
 The agent only remembers the path, public key and settings. So after a restart, the keys are ready again without you having to enter anything.
 
-No key? Create one with [GrabKEYgen](GrabKEYgen).
+No key? Create one with [GrabKEYgen](Create-SSH-keys).
 
 ## The columns
 
@@ -40,4 +42,4 @@ echo "ssh-ed25519 AAAA… name@pc" >> ~/.ssh/authorized_keys
 **Remove** takes the key out of the agent. The file on the disk stays unchanged.
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/keys.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/agent/keys.html).</sub>

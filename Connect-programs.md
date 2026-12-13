@@ -1,3 +1,5 @@
+<sub>🇬🇧 English · [🇩🇪 Deutsch](Programme-anbinden)</sub>
+
 ## OpenSSH, Git and VS Code
 
 Windows comes with OpenSSH. While GrabSHellAgent is running, `ssh`, `scp`, `sftp`, Git and VS Code use its keys automatically through the `openssh-ssh-agent` pipe. You don't need to set anything up.
@@ -27,4 +29,4 @@ In WinSCP and FileZilla, simply don't select a key file, and they will ask the a
 GrabSHell asks the agent when a session has neither a password nor a key file. See [Signing in](https://docs.grabdev.net/en/grabshell/login.html).
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/programs.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/agent/programs.html).</sub>

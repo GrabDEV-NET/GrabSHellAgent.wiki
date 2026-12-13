@@ -1,6 +1,8 @@
-# GrabSHellAgent at a glance
+<sub>🇬🇧 English · [🇩🇪 Deutsch](GrabSHellAgent-im-Überblick)</sub>
 
-![The GrabSHellAgent window](images/agent.webp)
+<img src="images/icon-agent.webp" width="56" align="right" alt="">
+
+![The GrabSHellAgent window](images/en/agent.webp)
 
 ## What the agent does
 
@@ -34,4 +36,4 @@ If you want, the agent looks for updates itself and reports them in the notifica
 - [Signing in with the browser](Signing-in-with-the-browser): with the browser extension
 
 ---
-*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/index.html).*
+<sub>This page in 24 languages, together with GrabSHell, at [docs.grabdev.net](https://docs.grabdev.net/en/agent/index.html).</sub>
