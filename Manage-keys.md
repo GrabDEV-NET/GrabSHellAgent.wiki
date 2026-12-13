@@ -1,0 +1,43 @@
+## Add a key
+
+1. Click **Add key** and choose the private key file (OpenSSH or PuTTY `.ppk`).
+2. If the key has a passphrase, the agent only asks for it the first time it is used.
+
+The agent only remembers the path, public key and settings. So after a restart, the keys are ready again without you having to enter anything.
+
+No key? Create one with [GrabKEYgen](GrabKEYgen).
+
+## The columns
+
+| Column | Meaning |
+|---|---|
+| Name, Key type, Fingerprint | Identify the key |
+| Status | **Ready**, **Ready until …** or **Locked** |
+| Remember passphrase | How long the decrypted key stays in memory |
+| Ask before every use | A confirmation prompt appears at every login |
+| Forward in all sessions | See [Agent forwarding](Agent-forwarding) |
+
+## Remember passphrase
+
+The passphrase is never saved. After you enter it, only the decrypted key stays in memory, for as long as you choose: **Ask every time**, 30 minutes, 2, 4 or 8 hours, or **Until the agent restarts**. After that, the agent asks again the next time the key is used.
+
+**Lock now** forgets all decrypted keys immediately, for example before you leave your desk.
+
+## Ask before every use
+
+If this option is on, every login shows "A program wants to use the key … Allow?". This way, you notice when a program uses your key that shouldn't.
+
+## Copy the public key
+
+Select a key and click **Copy public key**. Paste it into `~/.ssh/authorized_keys` on the server:
+
+```
+echo "ssh-ed25519 AAAA… name@pc" >> ~/.ssh/authorized_keys
+```
+
+## Remove
+
+**Remove** takes the key out of the agent. The file on the disk stays unchanged.
+
+---
+*Also available in 24 languages at [docs.grabdev.net](https://docs.grabdev.net/en/agent/keys.html).*
