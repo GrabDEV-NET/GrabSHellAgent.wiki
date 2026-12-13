@@ -5,10 +5,10 @@
 <h1 align="center">GrabSHellAgent und GrabKEYgen</h1>
 <p align="center">Kostenlose SSH-Werkzeuge für Windows von <a href="https://grabdev.net/">GrabDEV</a>, Open Source unter der Apache License 2.0.</p>
 
-| | Programm | Was es tut |
-|---|---|---|
-| <img src="images/icon-agent.webp" width="32" alt=""> | **GrabSHellAgent** | SSH-Agent für OpenSSH, Git, VS Code, WinSCP und PuTTY (Pageant-kompatibel). Hält deine Schlüssel bereit, signiert Anmeldungen und gibt den privaten Schlüssel nie heraus. Fragt auf Wunsch vor jeder Nutzung und leitet jeden Schlüssel nur dorthin weiter, wo du es erlaubst. Mit der Browser-Erweiterung meldet er dich auf Webseiten an. |
-| <img src="images/icon-keygen.webp" width="32" alt=""> | **GrabKEYgen** | Erzeugt Ed25519-, ECDSA- und RSA-Schlüssel und wandelt sie zwischen OpenSSH und PuTTY (.ppk) um. Eine portable Datei, ohne Installation. |
+| Programm | Was es tut |
+|---|---|
+| <img src="images/icon-agent.webp" width="24" alt="" align="top">&nbsp;**GrabSHellAgent** | SSH-Agent für OpenSSH, Git, VS Code, WinSCP und PuTTY (Pageant-kompatibel). Hält deine Schlüssel bereit, signiert Anmeldungen und gibt den privaten Schlüssel nie heraus. Fragt auf Wunsch vor jeder Nutzung und leitet jeden Schlüssel nur dorthin weiter, wo du es erlaubst. Mit der Browser-Erweiterung meldet er dich auf Webseiten an. |
+| <img src="images/icon-keygen.webp" width="24" alt="" align="top">&nbsp;**GrabKEYgen** | Erzeugt Ed25519-, ECDSA- und RSA-Schlüssel und wandelt sie zwischen OpenSSH und PuTTY (.ppk) um. Eine portable Datei, ohne Installation. |
 
 Beide sind kostenlos, privat und geschäftlich, ohne Lizenzschlüssel.
 

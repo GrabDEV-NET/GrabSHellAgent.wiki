@@ -5,10 +5,10 @@
 <h1 align="center">GrabSHellAgent and GrabKEYgen</h1>
 <p align="center">Free SSH tools for Windows by <a href="https://grabdev.net/">GrabDEV</a>, open source under the Apache License 2.0.</p>
 
-| | Program | What it does |
-|---|---|---|
-| <img src="images/icon-agent.webp" width="32" alt=""> | **GrabSHellAgent** | SSH agent for OpenSSH, Git, VS Code, WinSCP and PuTTY (Pageant compatible). Keeps your keys ready, signs logins and never hands out the private key. If you want, it asks before every use, and it forwards each key only where you allow it. With the browser extension it signs you in on websites. |
-| <img src="images/icon-keygen.webp" width="32" alt=""> | **GrabKEYgen** | Creates Ed25519, ECDSA and RSA keys and converts them between OpenSSH and PuTTY (.ppk). One portable file, no setup. |
+| Program | What it does |
+|---|---|
+| <img src="images/icon-agent.webp" width="24" alt="" align="top">&nbsp;**GrabSHellAgent** | SSH agent for OpenSSH, Git, VS Code, WinSCP and PuTTY (Pageant compatible). Keeps your keys ready, signs logins and never hands out the private key. If you want, it asks before every use, and it forwards each key only where you allow it. With the browser extension it signs you in on websites. |
+| <img src="images/icon-keygen.webp" width="24" alt="" align="top">&nbsp;**GrabKEYgen** | Creates Ed25519, ECDSA and RSA keys and converts them between OpenSSH and PuTTY (.ppk). One portable file, no setup. |
 
 Both are free of charge, for personal and business use, without a license key.
 
