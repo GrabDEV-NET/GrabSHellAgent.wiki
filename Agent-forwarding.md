@@ -15,9 +15,11 @@ Changes in the agent apply immediately.
 
 Before a program on the server uses your key, GrabSHell asks: **Once**, **For this connection** (only this key) or **Refuse**.
 
+GrabSHell recognizes signatures of files, such as signed Git commits, and names them in the prompt. They are asked for every time, even if the prompt is turned off. A server can never get a signature for a login on a web site through the [browser extension](Signing-in-with-the-browser).
+
 ## Turn on and off
 
-Forwarding and the prompt are on by default. You can turn both off:
+Forwarding is off for new sessions, the prompt is on. Sessions taken over from PuTTY, SecureCRT or an SSH config keep their setting. You switch both here:
 
 - for a session in the connection dialog
 - for a folder or a session in the context menu

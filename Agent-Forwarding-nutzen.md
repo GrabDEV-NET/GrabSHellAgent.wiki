@@ -15,9 +15,11 @@ Arbeitest du auf einem Server und willst von dort weiter, etwa `git pull` von ei
 
 Bevor ein Programm auf dem Server deinen Schlüssel nutzt, fragt GrabSHell: **Einmal**, **Für diese Verbindung** (nur dieser Schlüssel) oder **Ablehnen**.
 
+Signaturen für Dateien, etwa signierte Git-Commits, erkennt GrabSHell und nennt sie in der Rückfrage. Sie werden jedes Mal einzeln erfragt, auch wenn die Rückfrage aus ist. Anmeldungen bei Webseiten über die [Browser-Erweiterung](Anmeldung-im-Browser) kann ein Server nie unterschreiben lassen.
+
 ## Ein- und ausschalten
 
-Forwarding und Rückfrage sind standardmäßig an. Du kannst beides abschalten:
+Forwarding ist für neue Sitzungen aus, die Rückfrage an. Übernimmst du Sitzungen aus PuTTY, SecureCRT oder einer SSH-Konfiguration, gilt deren Einstellung. Du schaltest beides hier um:
 
 - für eine Sitzung im Verbindungsdialog
 - für einen Ordner oder eine Sitzung im Kontextmenü

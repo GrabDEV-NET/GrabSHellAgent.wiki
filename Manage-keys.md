@@ -19,6 +19,10 @@ No key? Create one with [GrabKEYgen](Create-SSH-keys).
 | Ask before every use | A confirmation prompt appears at every login |
 | Forward in all sessions | See [Agent forwarding](Agent-forwarding) |
 
+## Order {#order}
+
+Programs offer servers the keys in the order of the list. Many servers give up after about six refused keys, so move the ones you use most to the top with ▲/▼ or [[Alt+↑]]/[[Alt+↓]]. The order is saved.
+
 ## Remember passphrase
 
 The passphrase is never saved. After you enter it, only the decrypted key stays in memory, for as long as you choose: **Ask every time**, 30 minutes, 2, 4 or 8 hours, or **Until the agent restarts**. After that, the agent asks again the next time the key is used.
@@ -28,6 +32,8 @@ The passphrase is never saved. After you enter it, only the decrypted key stays 
 ## Ask before every use
 
 If this option is on, every login shows "A program wants to use the key … Allow?". This way, you notice when a program uses your key that shouldn't.
+
+The prompt names the program (for `ssh`, Git and GrabSHell with its process number, for PuTTY and WinSCP only the way it came), for logins the account and for signatures the purpose, such as `git`. After three refusals in a row, the agent refuses for 30 seconds without asking.
 
 ## Copy the public key
 
